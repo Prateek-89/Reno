@@ -28,9 +28,6 @@ export default function Home() {
 
   useEffect(()=>{ fetchNotices() }, [])
 
-  const handleEdit = (id: number) => {
-    window.location.href = `/notices/edit/${id}`
-  }
 
   const handleDelete = (id: number) => {
     setToDelete(id)
@@ -50,7 +47,7 @@ export default function Home() {
     <main className="max-w-4xl mx-auto p-6">
       <div className="flex justify-between items-center mb-6">
         <h1 className="text-2xl font-bold">Notice Board</h1>
-        <Link href="/notices/new" className="bg-green-600 text-white px-4 py-2 rounded">Add Notice</Link>
+          <Link href="/notice/new" className="bg-green-600 text-white px-4 py-2 rounded">Add Notice</Link>
       </div>
 
       {loading ? <p>Loading...</p> : (
